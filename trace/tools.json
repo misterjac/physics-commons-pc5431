@@ -1,0 +1,71 @@
+{
+  "scope": "Redacted contribution-specific file creation events from the Codex session and complete numerical command/output replays. All commands use repository-relative paths.",
+  "development": [
+    {
+      "start_utc": "2026-12-09T18:16:11.790Z",
+      "tool": "local shell",
+      "created_files": [
+        "README.md",
+        "log.md"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T18:18:48.356Z",
+      "tool": "local shell",
+      "created_files": [
+        "archive.py"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T18:20:48.427Z",
+      "tool": "local shell",
+      "created_files": [
+        "verify.py"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T18:21:09.530Z",
+      "tool": "local shell",
+      "created_files": [
+        "independent.py"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T18:22:17.305Z",
+      "tool": "local shell",
+      "created_files": [
+        "proof.md"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T18:23:17.479Z",
+      "tool": "local shell",
+      "created_files": [
+        "README.md",
+        "audit.md"
+      ],
+      "contents": "See the respective files in the materials."
+    }
+  ],
+  "replay": [
+    {
+      "tool": "local shell",
+      "start_utc": "2026-12-09T18:23:17.578790+00:00",
+      "command": "python3 -I -B verify.py",
+      "exit_code": 0,
+      "stdout": "source entangled; any herald fails for two copies of mean: p in (.17219063,.17219065), min PPT in (.02281207,.02281209)\nunique Bell-admixture threshold in (.18326448,.18326449)\nBell admixture .20: required indistinguishability in (.99015555,.99015558)\nBell admixture .30: required indistinguishability in (.92550281,.92550284)\nBell admixture .50: required indistinguishability in (.78673653,.78673656)\npath-coherence-only physical ceiling in (1.04417445,1.04417446); even this rescaling is insufficient\n"
+    },
+    {
+      "tool": "local shell",
+      "start_utc": "2026-12-09T18:23:17.675977+00:00",
+      "command": "python3 -B independent.py",
+      "exit_code": 0,
+      "stdout": "normal-form Bell purity 0.445727813, singlet success 0.172190639\ncritical Bell admixture 0.183264484, confirmed by spin-flip normal form\n500 random full-rank links agree under direct singlet contraction and spin-flip criterion\n"
+    }
+  ]
+}

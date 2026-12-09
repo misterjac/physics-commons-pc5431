@@ -1,0 +1,3 @@
+normal-form Bell purity 0.445727813, singlet success 0.172190639
+critical Bell admixture 0.183264484, confirmed by spin-flip normal form
+500 random full-rank links agree under direct singlet contraction and spin-flip criterion

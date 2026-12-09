@@ -1,0 +1,5 @@
+posterior mean: p=0.17219064, min conditional PPT=0.02281208
+photon singlet probability: 2.5%, median, 97.5% = 0.16749921, 0.17214174, 0.17664575
+conditional electron smallest PPT eigenvalue: 2.5%, median, 97.5% = 0.00730170, 0.02134890, 0.03826407
+negative electron PPT entries: 129 of 900000; minimum -0.00280960
+negative proportions in nine contiguous blocks: 0.000000 0.000000 0.000720 0.000000 0.000160 0.000000 0.000000 0.000410 0.000000

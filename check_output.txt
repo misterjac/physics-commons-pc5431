@@ -1,0 +1,6 @@
+source entangled; any herald fails for two copies of mean: p in (.17219063,.17219065), min PPT in (.02281207,.02281209)
+unique Bell-admixture threshold in (.18326448,.18326449)
+Bell admixture .20: required indistinguishability in (.99015555,.99015558)
+Bell admixture .30: required indistinguishability in (.92550281,.92550284)
+Bell admixture .50: required indistinguishability in (.78673653,.78673656)
+path-coherence-only physical ceiling in (1.04417445,1.04417446); even this rescaling is insufficient
